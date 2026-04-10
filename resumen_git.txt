@@ -11,7 +11,7 @@ git diff -> se ven diferencias entre commits
 git branch -> para crear o eliminar ramas
 git checkout (-b crear y cambiar de rama) version_commit -> se pasa a la versión que se ha decido hacer antes, los commits anteriores no se eliminan o se cambia entre ramas
 git switch "sombre rama" -> cambiar de rama
-git merge main -> se juntas las dos ramas antes separadas puede haber errores si se modifica la misma línea de código
+git merge main -> se juntas las dos ramas antes separadas puede haber errores si se modifica la misma línea de códigoo
 
 **repositorio remoto
 git clone -> copias un repositorio en un carpeta git local
