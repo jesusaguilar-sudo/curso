@@ -1,6 +1,6 @@
 **git basics
 git init
-git add
+git add // con . se pone todo, también se puede añadir archivos específicos
 git commit -m "El nombre que sea"
 git log -> ver commits
 git status -> se ve código modificado
