@@ -1,0 +1,38 @@
+**git basics
+git init
+git add
+git commit -m "El nombre que sea"
+git log -> ver commits
+git status -> se ve código modificado
+git config -> cambiar diferentes configuracioes de git
+git diff -> se ven diferencias entre commits
+
+**git branches
+git branch -> para crear o eliminar ramas
+git checkout version_commit -> se pasa a la versión que se ha decido hacer antes, los commits anteriores no se eliminan o se cambia entre ramas
+git switch "sombre rama" -> cambiar de rama
+git merge main -> se juntas las dos ramas antes separadas puede haber errores si se modifica la misma línea de código
+
+**repositorio remoto
+git clone -> copias un repositorio en un carpeta git local
+git remote -> ver repositorios asociados
+git push -> envía actualización al repositorio
+git pull -> coge cmabios de otros repositorios
+git fetch -> actualiza sólo la rama sin cambiar mis archivos para ver el resto del archivos
+
+**Undoing changes
+git revert -> crea nuevo commit que desace un commit previo
+git reset -> elimina archivos del staging area (lugar donde se quedan los archivos al poner un add)
+
+para ayuda: git <command> --help
+
+**diferentes cónfigudaraciones
+____________________________________________________
+| --system -> uso entre muchas personas             |  luego se debería configuara cada parte de git con cada nombre 
+|  ____________________________________________     |
+| |    -- global -> uso una persona            |    |         
+| |    ___________________________________     |    |                  
+| |   | -- local -> uso para un proyecto  |    |    |
+| |   |___________________________________|    |    |                  
+| |____________________________________________|    |                           
+|___________________________________________________|
